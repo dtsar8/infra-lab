@@ -1,0 +1,8 @@
+.terraform/
+*.tfstate*
+*.tfvars
+!*.tfvars.example
+.env
+*.vault
+kubeconfig*
+*.log
