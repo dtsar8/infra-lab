@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**Status: im Aufbau** — echte Historie ab Start, jeder Baustein als Issue → Branch → PR → Review → Merge → Tag.
+**Status: im Aufbau** — jeder Baustein als Issue → Branch → PR → Review → Merge → Tag.
 
 Homelab als Code: Virtualisierung, Kubernetes, Konfigurationsmanagement und Monitoring — reproduzierbar statt von Hand.
 
